@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+title: "\"It Defaults to Cultural Stereotypes\": Interaction, Harms, and Governance of Generative AI in Bangladeshi Newsrooms"
+type: article
+date-released: 2026-12-15
+authors:
+  - family-names: Hossain
+    given-names: Ariyan
+    affiliation: BRAC University
+  - family-names: Rabbi
+    given-names: Kazi Kamruzzaman
+    affiliation: BRAC University
+  - family-names: Sultana
+    given-names: Sharifa
+    affiliation: University of Illinois Urbana-Champaign
+keywords:
+  - generative AI
+  - journalism
+  - qualitative interviews
+  - Bangladesh
+  - bias
+  - verification
